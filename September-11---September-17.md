@@ -1,6 +1,6 @@
 ## Tuesday
 
-I helped solder boards, but I don’t know which PCB was which, and am therefore unable to comment further on the significance of the day. 
+I helped solder PCBs, but I don’t know which board was which or did what, and am therefore unable to comment further on the significance of the day. Why does the solder smell like fish? 
 
 ## Wednesday to Friday
 
