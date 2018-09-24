@@ -1,4 +1,4 @@
-Note: I had been doing Tuesday - Monday on my previous portfolios instead of Monday to Friday. Since I'm changing to the latter now, Monday is duplicated between This and the previous entry.
+Note: I had been doing Tuesday - Monday on my previous portfolios instead of Monday to Friday. Since I'm changing to the latter now, Monday is duplicated between this and the previous entry.
 
 ## Monday
 We spent Monday working on the code for the Robotic Arm, which involved significant changes to paths within files, and trying to determine which directories where properly updated. We learned about the include function in Python, which allows you to import from other directories. Navigating the files and troubleshooting gave me a really good idea of how full projects are organized, with reusable assets in an external folder, and just the python and Kivy file in the main directory. This helps eliminate redundance between projects.
