@@ -12,3 +12,8 @@ We worked on getting the movement of the arm to be more smooth. In Stepper, we e
 
 ## Friday
 We worked on getting the piston to actuate. After connecting the air, we were still encountering issues. This was due to a line in the `toggle_arm()` function that would reset micro steps. We found that removing this fixed the issue, but didn't know why. One problem we encountered was that if we lowered to the arm to the ball, and turned on the magnet, it wasn't strong enough to pick it up. The only solution we could think of was filing down the plastic housing of the magnet, since PWM was already at maximum.
+
+
+### Goals
+_One of my goals for next week is understanding the wiring for this main board, because as of now I have no clue what controls what, leading to confusion while coding_
+![My goal for next week is to understand the wiring of the arm better](https://github.com/SunilMadhow/Portfolio/blob/master/IMG_2239.JPG)
