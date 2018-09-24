@@ -1,6 +1,7 @@
 Note: I had been doing Tuesday - Monday on my previous portfolios instead of Monday to Friday. Since I'm changing to the latter now, Monday is duplicated between This and the previous entry.
 
 ## Monday
+We spent Monday working on the code for the Robotic Arm, which involved significant changes to paths within files, and trying to determine which directories where properly updated. We learned about the include function in Python, which allows you to import from other directories. Navigating the files and troubleshooting gave me a really good idea of how full projects are organized, with reusable assets in an external folder, and just the python and Kivy file in the main directory. This helps eliminate redundance between projects.
 
 ## Tuesday 
 We worked on getting the magnet on the arm to work. For awhile, the magnet wouldn't turn on at all. This turned out to be a hardware problem, which was easily amended. We then realized, however, that the magnet would remain on even if we terminated the program, which led to it getting very hot. For this reason, we added a line to turn it off when the program is exited. We hadn't realized that the correct button to close the button was the 'x' instead of the escape key until we made this modification.
