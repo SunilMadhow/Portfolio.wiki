@@ -9,3 +9,6 @@ We spent these days building up the board for the Robotic Arm, as we discovered 
 ## Monday
 
 We spent Monday working on the code for the Robotic Arm, which involved significant changes to paths within files, and trying to determine which directories where properly updated. We learned about the include function in Python, which allows you to import from other directories. Navigating the files and troubleshooting gave me a really good idea of how full projects are organized, with reusable assets in an external folder, and just the python and Kivy file in the main directory. This helps eliminate redundance between projects.
+
+_The Raspberry PI gave us trouble with frequent overheating_
+![The Raspberry PI gave us trouble with frequent overheating](https://hackadaycom.files.wordpress.com/2015/08/burning-raspberry-pi-thumb.jpg?w=600&h=600)
