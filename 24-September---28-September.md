@@ -10,5 +10,7 @@ We encountered a bug while working on automation, where the raising and lowering
 # Thursday
 We still haven't figured out the issue, but think it might have something to do with Slush's `waitMoveFinish()` function. 
 
+[The new setup for the assembly]()
+
 # Friday
 We worked on the issue some more, and finally gave up on it. Doug says its something with the hardware (or at least source code) of Slush, as Emmy and Anjali were having the same problem. I started working on transferring our setup to one of the new frameworks. The wiring was much more clear to me when this was done (where power is coming from, etc.). We also messed around a bit with odrive, which is awesome.
