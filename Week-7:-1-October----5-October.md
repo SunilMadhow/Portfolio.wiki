@@ -14,3 +14,4 @@ I was absent.
 We started off by labeling the newly cloned surface tablets.  
 
 # Friday
+We all got surface tablets, and tried to get them to work with our RPIs. I was able to SSH using a different address (not 172.17.22.01) but unable to run FlappyKivy on Pycharm. I spent the whole period trying to get this to work, but as I don't really understand networking, I wasn't able to get anything done on this front
