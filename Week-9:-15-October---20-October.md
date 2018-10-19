@@ -9,3 +9,11 @@ On Tuesday, I finished commenting the Board.py file. After having `setIOState()`
 
 ![](https://cdn.sparkfun.com/assets/6/4/7/1/e/51ae0000ce395f645d000000.png)
 _The I2C protocol showing all how the master controls the timing_
+
+# Wednessday
+On Wednesday, 
+
+# Thursday
+
+# Friday
+We started Friday by clearing out the setup in P-3, and dispersing the projects across it. I've been assigned to the Kundts Tube. I just spent the time we weren't moving tables around familiarizing myself with the objectives of the project, and what needed to be done. It seems like the hardware needs to change substantially, and the code needs to be converted into Python. Henry and I will probably either start small, with making the UI, or go straight into changing the hardware. 
