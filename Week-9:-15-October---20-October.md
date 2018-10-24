@@ -11,7 +11,7 @@ On Tuesday, I finished commenting the Board.py file. After having `setIOState()`
 _The I2C protocol showing all how the master controls the timing_
 
 # Wednesday - Thursday
-On Wednesday, we worked on commenting the examples in the Slush engine. These were already fairly well documented, but we added a few comments. The examples were about controlling the slush engine based on a switch. I learned about NC vs NO switches
+On Wednesday, we worked on commenting the examples in the Slush engine. These were already fairly well documented, but we added a few comments. The examples were about controlling the slush engine based on a switch. I learned about NC vs NO switches. On Thursday, we commented different examples,but these were also fairly clear already. 
 
 # Friday
 We started Friday by clearing out the setup in P-3, and dispersing the projects across it. I've been assigned to the Kundts Tube. I just spent the time we weren't moving tables around familiarizing myself with the objectives of the project, and what needed to be done. It seems like the hardware needs to change substantially, and the code needs to be converted into Python. Henry and I will probably either start small, with making the UI, or go straight into changing the hardware. 
