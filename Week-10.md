@@ -11,4 +11,4 @@ This day was full of weird bugs and glitches in Pycharm, Kivy, and SFTP. we spen
 We went to Autodesk, The exploratorium, and The Golden Gate Bridge. Autodesk had a lot of cool-looking things, but I kept feeling like they were overselling the significance of what they do. The utility of their free-sculpting mode eluded me, but we built a pretty cool looking chair. Then we toured their 'museum,' where they showed us a plane that a computer had generated that will likely never be possible... We went to the Exploratorium, my favourite part of which was the sensory dome, in which you complete a maze in the complete dark.
 
 # Friday
-We went to Jameco, Dropbox, and Airbnb. It was kinda interesting to see 
+We went to Jameco, Dropbox, and Airbnb. It was kinda interesting to see the differences in different working environment, but none of them really called me. I really liked seeing NASA: The blimp hangar and the world's largest wind tunnel were way cooler to me than free latte. 
