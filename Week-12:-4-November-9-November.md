@@ -1,6 +1,8 @@
 # Monday 
 Messed around with trying to get the amp to work some more. We're not getting any explicit errors while trying to use the function generator, but we're not generating any frequency. We think this probably ahs to do with the wiring of our I2C connector, but the diagram Molly gave us doesn't give the specific locations of every wire. The SPI is a very simple connection, so we think that this is probably correct, but have no way to test this. 
 
+![](https://github.com/hurschel/Portfolio/wiki/images/speaker_schematic.JPG)
+_the schematic we followed in assembling the speaker system_
 # Tuesday
 We decided to go back to troubleshooting the seal, because we were totally stuck on the FG. We replaced the button for toggling the seal with a slider, just so it would be easier to see what was happening. We discovered that even though the seal was barely moving in the `x` direction, the motor was definitely rotating in the net right direction. The problem was that it was so jittery that it seemed to not be moving at all and just making noise
 
