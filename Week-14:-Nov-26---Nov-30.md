@@ -1,9 +1,9 @@
 # Monday
-
+We worked on wiring the SPI connection between the Function Generator and the MIB. We used an MIB schematic and a diagram of the FG board to match up the connections between the boards.In order to do this, we had to carefully trace the color changes in the wires, and after failing to mentally do this a few times, we just did it on paper.We tried using `speaker.py` but it turned out to be the wrong file to use.
 # Tuesday
-
+We kept trying to use `speaker.py` but we didn't know what all the function parameters meant. We tried finding the address with `i2cdetect` but it told us nothing was connected. This was a confusing an unproductive day
 # Wednesday
- 
-# Thursday
-
+Mr Harlow told us to just rip `sendData()` and `sendFreq` out of the Chladni tube, and after doing that, we were able to get a good sound from the speaker using the FG. We still had no volume control, but by the end of the period, we were able to use a Kivy slider to control the frequency. The wave patterns we saw were very cool. We noticed that there is a hole either in or around the speaker which is allowing balls to pass through the back. We will need to take this apart and address this.
+# Thursday - Friday
+Now gather round and hear our tale of woe! We set our sights on using the IC chip to control volume, but realized that we should first commit to github. And then began a series of events so utterly bilious and malignant that we nearly swooned. While trying to send our files , we made a gigantic mess and at some point replaced all of our files with old broken ones. We performed emergency surgery, copying the files from a still un-synced PyCharm into a text file. We then tried again with a new repo: NewNewKundtsTube, and got it right. This was real scary. 
 # Friday
