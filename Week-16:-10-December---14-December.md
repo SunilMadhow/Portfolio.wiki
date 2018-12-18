@@ -1,0 +1,11 @@
+# Monday
+Miles started to help us to troubleshoot the speaker. He reprogrammed the Cyprus chip to use new functions instead of just the `spidev` library. Since it took an entire period to load, we weren't able to work on the project on Monday. Instead, we tried to troubleshoot PyCharm, which we weren't able to use. Since making a change in our `ssh` file, things have been on the fritz, and we've had to frequently put out fires in PyCharm. It was telling us it couldn't find the remote interpreter. We weren't able to fix this. We modified the remote configuration, and were able to connect and browse to the file, but the error message always had the wrong ip adress on it for some reason. We just started using VNC and IDLE, and it works just as well for us
+
+# Tuesday
+We tried using Miles' new functions for SPI, but they still didn't work. We started to check the hardware hookups, referencing the diagrams of the MIB and  the FG. It all seemed correct. Then we used the logic analyzer and found that the SPI signal being sent was correct (i.e. we call `write_spi_byte()` and it sends the correct value). This lead us to believe it was a problem with the digital potentiometer or the FG. 
+
+# Wednesday - Thursday
+We tried bypassing the digital potentiometer and it made a frequency that we sent it! But then it promptly stopped working. It really did seem completely random whether it works or not, but clearly there was some reason for it. We tried using the logic analyzer on the input to the FG and saw pretty wacky readings, but since the number we send is so heavily scaled we thought it was probably correct. We also helped Leo clean the magnetic files off his project so they could do maintenance!
+ 
+# Friday
+We kept helping clear off the magnets because Miles wanted to check something on the Cyprus. We logic analyze'd a couple different ports on the MIB (I actually don't know how they were chosen, Miles did it), and apparently they seemed in order. We thought it was weird that the speaker was working at one point and then just stopped. Eventually, Mr. Harlow determined the problem was probably that we needed a chip select because it wasn't being held low properly.  We began to solder on the connection so that we would be able to connect to the SPI port on the MIB. 
