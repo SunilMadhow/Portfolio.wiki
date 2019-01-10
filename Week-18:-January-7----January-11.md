@@ -8,4 +8,4 @@ We reconnected the pi to the Kundt's tube. When we ran a program to do the same 
 I put print statements throughout the `Cyprus_Commands_RPI.py` file, to help trace through the file and make sure we were accessing every function in the correct order and way. Everything looked as it should, which led me to believe it was either a problem with one of the low-level commands like `write_i2c_daya_byteI()`, which interestingly calls `spi_write_word()` (unlikely), or with our use of the file. I know that the Cyprus chi[ uses SPI to interface through the MIB, so I'm pretty convinced the Cyprus file is correct.
 
 _the print statements inside the command_
-![](https://github.com/SunilMadhow/Portfolio/blob/master/image.jpg)
+![](https://github.com/SunilMadhow/Portfolio/blob/master/FDE4200E-4E86-44A6-A959-C4A65C619B58.jpg)
