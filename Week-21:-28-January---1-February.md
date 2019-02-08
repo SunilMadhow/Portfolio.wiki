@@ -1,0 +1,14 @@
+# Monday
+Project working with sliders choosing values for freq, vol, length. We are planning to change the UI so that the seal's movement is less excruciating. This will probably mean moving the tube with a separate button after choosing the desired location. We spent the day messing the the project to ensure there is no sequence of events that causes glitches.We also changed the max value of frequency to 500 Hz because 1000 Hz was painful and didn't maker any interesting patterns.
+
+# Tuesday
+We opened up the end of the tube to change the home  position for the seal.It wasn't closing enough to produce a perfect seal. This took a couple tries, because the first time we did it, we made it so tight that it was unable to reach the correct position when actually inside the tube, even though it worked when outside. We also started writing an easter egg that plays songs. We figured out how to make a double tap on the `Kundts Tube` label plays a (manually written) version of Mary Had a Little Lamb.
+
+# Wednesday 
+We were hearing weird noises from the amp, and the quality of the speaker's sound was bad. Our wires were flipped when they entered the audio board, and fixing this made the sound go away. We also discovered that our double-click functionality was kind of broken: the song would start playing when we double tapped anywhere on the screen. The documentation told us that we had to check the collide-zone to make sure it aligned with the label itself, which made it work properly. We also increased the speed of the motor to make it less painful to use.  
+
+# Thursday  
+We decided to steal all the `.mid` files from the Guitar repo, and figure out how to play them on the Kundt's tube. Nathan told us about a library called mido, and we started trying to use it. At first, we were a bit confused about what a `.mid` file contained. Looking at it on Jacob's computer really helped us understand how midi messages work. By looking at the guitar code, we were able to get a pretty crude imitations of midi files on the tube. 
+
+# Friday
+Nathan helped us make some changes to make sounds sound better on the tube. This included inserting a delay between identical notes, and keeping track of the pitch of notes to just play the highest tone in each message. We integrated the file with all the midi stuff into our main (but kept the files seperate), and cleaned up everything so it's as clear as possible. So the result: a decent midi player that works with some songs really well and not well at all with others. We're planning on just using the songs we're able to play very well and make cool patterns in the Kundts Tube
