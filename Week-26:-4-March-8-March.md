@@ -1,0 +1,11 @@
+# Monday
+We began to work on the light mixing project. Mr. Harlow gave us a prototype gimbal, and we started trying to make it move. We got the axes to move via python, and then set about trying to use joystick data to control it. We looked at the pygame documentation and the pong project to get the joystick position. When we did this, we saw that we were only getting values of zero for each joystick axis. It turned out, as Blake told us, that this was because we needed to `pygame.event.pump()` after each iteration of our `for` loop. 
+
+# Tuesday
+We started using the joystick to control the motors. It was pretty easy to move the motor from left to right/back to front using the joystick, but the final thing needed to start in the center and move 45 degrees to each side. For now, we just made it so we could control both axes with the joystick. 
+
+# Wednesday - Thursday
+We were having trouble with various aspects of the construction of the gimbal. Firstly, the collar that kept the tube-thing on the axle was loose, so we weren't able to make consistent calculations on degrees per position. Mr Harlow showed us how to tighten it, and also helped us replace many screws that weren't properly fitted to their holes. This introduced an element of robustness that allowed us to associate a certain position with a right angle. We also noticed that we were often missing the home sensor on one of the motors. We had to screw it in more, which was pretty trivial. We did begin to wonder how much consistency we can expect from the machining, because our conversion factors go to quite a few decimal places. We might have to tweak numbers for each Gimbal.
+
+# Friday
+We noticed that the motors were both moving pretty jerkily. We tried playing with the values of the `stepper` object, and eventually decided we needed to make it go slower. We decided that instead of controlling the position of the motors, we would control their velocity, so that the motors a) don't snap back to center, and b) can change velocity based on how far the joystick is displaced. The range of velocities available to the user contains the specifications in the design guide. There's still some lag, which we hope to fix eventually
