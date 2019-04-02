@@ -1,0 +1,8 @@
+# Monday - Tuesday
+On Monday we started thinking about how we'd control the LEDs in the lightmixing project. Since we didn't want to do any inadvertent damage to the big fancy led in the gimble, we got a simple one to experiment with. We were told to plug it in to the GPIO on the MIB. When we did this, the LED turned on, but we were unable to control it using the `Cyprus_Commands_RPI` as we thought we should. We also had only a hazy understanding of the `cyprus` functions: we didn't know whether the PWM was given as a value from 0-255 or 0-1, etc.
+
+# Wednesday - Thursday
+We kept experimenting with the Cyprus Commands. We tried various values for `value` in `write_pwm(port, parameter, value)`, but nothing made any effect. We also tried `write_servo_position()`, on the advice of Mr. Harlow, but it didn't work either. We decided it was time to logic analyze the pins, to figure out exactly what we were sending to our LED. We got Molly's help to figure out which pins were which on the output, and saw that our control pin was held high. We didn't know how to trace the connections backward along the MIB, so we weren't able to see where the problem first occurred. 
+
+# Friday
+Miles came back to school, so we asked for his help. He explained to us exactly how to use his code. First, we needed to tell the Cypress which `COMPARE_MODE` we wanted to use (`GREATER_THAN`, `LESS_THAN`, etc). Then we needed to send the period, followed by the amount of time we wanted the signal to be high (so `time_on`/`period` gives duty cycle). When we followed his instructions, the LED still didn't work
