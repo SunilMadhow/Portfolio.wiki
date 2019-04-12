@@ -1,0 +1,2 @@
+# Thursday
+On Thursday, I helped Aaron and Chris fit the plastic panels to the Kundt's tube, and lengthened the final cables on the first gimble. To fit the Kundt's tube, I first slipped little pieces into the crevices on the frame (which was very satisfying). Then, after clearing the holes of detritus, I helped attach mounts to these pieces. Finally, peeling the paper off of the panels, we screwed them onto the mounts. We realized we'll have to take off two panels at the bacl
