@@ -1,0 +1,9 @@
+# Monday - Wednesday
+We doubled down on paneling the Kundt‘s tube. We realized that we had forgotten about the door-panel on the back side of the Kundt‘s tube, which meant we would have to remove the adjacent ones in the future. We didn‘t worry about this for now though. We measured the frame gaps, and used the mallet to make them identical on either side so we could print out identical pallets from the same blueprint. We worked mostly on the panels, unless the area was too crowded. When this was the case, we just worked on pwming using the knob on the joystick. After three days, we had the majority of the tubed panel-d
+
+
+# Thursday 
+Chris and Aaron were told to start working on the Ball wall, so Henry and I were left on our own to panel the east side of the tube. Since the panels were trapezoidal , we had to test a couple different orientations to get them to fit, and had to kind of cram in the panel. We loosened some of the screws so that the middle bar was more pliable, and that finally allowed us to do this. 
+
+# Friday
+I drilled holes in the circuit board for analog to digital conversion. It had been manufactured with holes too small, so I took a #64 bit and drilled through all of them. That took about 15 minutes. After that, I started soldering resistors into the board. That was it.
