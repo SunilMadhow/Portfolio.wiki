@@ -25,6 +25,6 @@ The Kundt’s tube taught me how hard it can be to make a (seemingly) simple sys
 
 ***
 
-We still need to document our code for both projects so that future programmers will be able to troubleshoot the bugs that remain (especially for Light Mixing). We will also probably try to restructure our code so it can be more easily interpreted (Kundt’s Tube is especially convoluted currently).
+We still need to document our code for both projects so that future programmers will be able to troubleshoot the bugs that remain (especially for Light Mixing). We will also probably try to restructure our code so it can be more easily interpreted (Kundt’s Tube is pretty convoluted currently).
 
 As a programmer this year, I learned a lot about how to write code with specific hardware in mind. Though I learned a bit about programming (GUI making, threads, etc), where I made real strides was in taking my computer knowledge outside of the totally sterilized environment of a traditional computer science class to create something that *actually does something*. That’s pretty cool. 
